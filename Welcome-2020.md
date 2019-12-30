@@ -1,4 +1,4 @@
 Welcome to the LearnAzureFunction wiki!
 
 Hello
-NEXT
+NEXT UPDATE
